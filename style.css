@@ -1,0 +1,74 @@
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#0f2027;
+  font-family:Arial;
+}
+
+.player{
+  width:260px;
+  background:#111;
+  color:white;
+  padding:15px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 0 20px black;
+}
+
+.player img{
+  width:100%;
+  border-radius:10px;
+  animation: spin 8s linear infinite;
+}
+
+@keyframes spin{
+  from{transform:rotate(0);}
+  to{transform:rotate(360deg);}
+}
+
+.progress{
+  height:5px;
+  background:#444;
+  border-radius:10px;
+  margin:10px 0;
+  overflow:hidden;
+}
+
+.bar{
+  width:40%;
+  height:100%;
+  background:#00ff9d;
+  animation: move 3s infinite alternate;
+}
+
+@keyframes move{
+  from{width:10%;}
+  to{width:90%;}
+}
+
+.controls{
+  display:flex;
+  justify-content:space-around;
+  font-size:22px;
+  margin-top:10px;
+}
+
+.controls span{
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.controls span:hover{
+  color:#00ff9d;
+  transform:scale(1.2);
+}
+
+.play{
+  background:#00ff9d;
+  color:black;
+  padding:5px 12px;
+  border-radius:50%;
+}
